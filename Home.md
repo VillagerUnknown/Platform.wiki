@@ -1,6 +1,8 @@
-# Welcome to VillagerUnknown's Platform Wiki!
+# VillagerUnknown's Platform Wiki!
 
 _This wiki is a work in progress._
+
+VillagerUnknown's Platform is a library intended to simplify the development and versioning of multiple Minecraft Mods.
 
 ## Tutorials
 
