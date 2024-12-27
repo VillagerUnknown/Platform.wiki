@@ -2,7 +2,7 @@ VillagerUnknown's Platform is a library intended to simplify the development of,
 
 ## Load Cycle
 
-The Platform load cycle ensures that Platform is always loaded by Minecraft before any mods using Platform.
+Platform's load cycle ensures that Platform is always loaded by Minecraft before any mods using Platform.
 
 1. Platform.platform_init method runs once when Platform is initialized.
 2. Platform.mod_init method runs for every mod when the mod is initialized.
