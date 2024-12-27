@@ -1,5 +1,3 @@
-# VillagerUnknown's Platform Wiki!
-
 _This wiki is a work in progress._
 
 VillagerUnknown's Platform is a library intended to simplify the development of, and versioning between, multiple Minecraft Mods.
@@ -15,3 +13,7 @@ VillagerUnknown's Platform is a library intended to simplify the development of,
 * Timer
 * Util
 * PlatformMod
+
+
+***
+> I'm new to modding Minecraft. That means that there are probably vanilla ways, and more efficient ways, to accomplish things that I've added extra code to accomplish. That's fine. As I learn new things, and the appropriate way to do things, I'll update the code in Platform.
