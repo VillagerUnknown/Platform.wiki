@@ -4,7 +4,7 @@ VillagerUnknown's Platform is a library intended to simplify the development of,
 
 ## Tutorials
 
-* How to create a Minecraft Mod with VillagerUnknown's Platform
+* [How to create a Minecraft Mod with VillagerUnknown's Platform](https://github.com/VillagerUnknown/Platform/wiki/How-to-create-a-Minecraft-Mod-with-VillagerUnknown's-Platform)
 
 ## Codebase
 
