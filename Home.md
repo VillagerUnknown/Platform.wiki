@@ -15,7 +15,7 @@ Platform includes Type Adapters to serialize/deserialize json strings.
 * OptionalGlobalPosTypeAdapter for Optional<GlobalPos> objects
 * WorldPositionsMapTypeAdapter for Map<String, Set<BlockPos>> objects
 
-### List
+### Lists
 
 Platform includes classes to help create and load files containing lists.
 
@@ -31,7 +31,7 @@ _These may be removed in the future when I find the vanilla methods._
 * ShowPlayerGameMenuPayload sends a packet to the client to show the game menu.
 * ToastMessagePayload sends a packet to the client to show a toast message.
 
-### Timer
+### Timers
 
 Platform includes timers that can hold additional data.
 
