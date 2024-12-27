@@ -17,7 +17,7 @@ Platform includes Type Adapters to serialize/deserialize json strings.
 
 Platform includes classes to help create and load files containing lists.
 
-* StringsList for List<String> objects
+* StringsList for List\<String\> objects
 
 ### Network
 
