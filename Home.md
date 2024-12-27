@@ -6,7 +6,7 @@ Platform's load cycle ensures that Platform is always loaded by Minecraft before
 
 1. `Platform.init_platform` method runs once when Platform is initialized. It registers the network payloads and adds any features for Platform (currently only the commands).
 
-2. `Platform.init_mod` method runs for every mod when the mod is initialized. It reports information about the mod to the server log.
+2. `Platform.init_mod` method runs for every mod when the mod is initialized. It reports information about the mod to the server log (currently only the MOD_ID and version).
 
 ## Tutorials
 
