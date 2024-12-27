@@ -1,5 +1,3 @@
-_This wiki is a work in progress._
-
 VillagerUnknown's Platform is a library intended to simplify the development of, and versioning between, multiple Minecraft Mods.
 
 ## Tutorials
