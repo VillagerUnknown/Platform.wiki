@@ -10,8 +10,8 @@ VillagerUnknown's Platform is a library intended to simplify the development of,
 
 Platform includes Type Adapters to serialize/deserialize json strings.
 
-* OptionalGlobalPosTypeAdapter for Optional<GlobalPos> objects
-* WorldPositionsMapTypeAdapter for Map<String, Set<BlockPos>> objects
+* OptionalGlobalPosTypeAdapter for Optional\<GlobalPos\> objects
+* WorldPositionsMapTypeAdapter for Map\<String, Set\<BlockPos\>\> objects
 
 ### Lists
 
