@@ -2,7 +2,7 @@ _This page is a work in progress_
 
 The process to create a Mod with Platform is very simple. It's a typical fabric mod with cloth config and mod menu. The key difference is how we use Platform to register the config and build the PlatformMod object.
 
-Creating a Mod with Platform depend on 4 things:
+Creating a Mod with Platform depends on 4 things:
 1. Entrypoint - We'll register the Mod with Platform at the Entrypoint.
 2. Config - Platform uses Cloth Config.
 3. Mod Menu Client Integration.
