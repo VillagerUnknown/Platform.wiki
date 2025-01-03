@@ -8,11 +8,11 @@ Creating a Mod with Platform depends on 4 things:
 3. Mod Menu Client Integration.
 4. Features - The features that make up the mod.
 
-For this tutorial we'll imagine that we're making the "VillagerUnknown's Unique Mod Name" mod. When setting up our mod we'll want to ensure that we have a `main/resources/assets/uniquemodname` directory for our `lang` directory and icon. Some files, such as blockstates, models, worldgen, etc. will have to be placed in a `main/resources/assets/villagerunknown-uniquemodname` directory.
+For this tutorial we'll imagine that we're making the "AuthorName's Unique Mod Name" mod. When setting up our mod we'll want to ensure that we have a `main/resources/assets/uniquemodname` directory for our `lang` directory and icon. Some files, such as blockstates, models, worldgen, etc. will have to be placed in a `main/resources/assets/authorname-uniquemodname` directory.
 
 # 1. Entrypoint
 
-In the mod's entrypoint we'll register the mod with Platform and then assign the returned values from the registration to properties within the mod.
+In the mod's entrypoint we'll define the platform name, register the mod with Platform, and then assign the returned values from the registration to properties within the mod.
 
 After we've registered the mod and assigned the properties we can initialize the mod.
 
