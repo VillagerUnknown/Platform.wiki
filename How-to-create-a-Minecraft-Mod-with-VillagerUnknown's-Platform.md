@@ -18,72 +18,91 @@ After we've registered the mod and assigned the properties we can initialize the
 
 Platform includes a Feature Manager. We specify the initialization method when we add the feature. We can add as many features as we want to help keep the mod organized.
 
-`public class Uniquemodname implements ModInitializer {
-	
-	public static PlatformMod<UniquemodnameConfigData> MOD = null;
-	public static String MOD_ID = null;
-	public static Logger LOGGER = null;
-	public static UniquemodnameConfigData CONFIG = null;
-	
-	@Override
-	public void onInitialize() {
-		// # Register Mod w/ Platform
-		MOD = Platform.register( "uniquemodname", Uniquemodname.class, UniquemodnameConfigData.class );
+`
+
+	public class Uniquemodname implements ModInitializer {
 		
-		// # Set the Mod's properties from the PlatformMod object.
-		MOD_ID = MOD.getModId();
-		LOGGER = MOD.getLogger();
-		CONFIG = MOD.getConfig();
+		public static PlatformMod<UniquemodnameConfigData> MOD = null;
+		public static String MOD_ID = null;
+		public static Logger LOGGER = null;
+		public static UniquemodnameConfigData CONFIG = null;
 		
-		// # Initialize Mod
-		init();
+		@Override
+		public void onInitialize() {
+			// # Define the platform name (this replaces "villagerunknown")
+			Platform.define( "authorname" );
+
+			// # Register Mod w/ Platform
+			MOD = Platform.register( "uniquemodname", Uniquemodname.class, UniquemodnameConfigData.class );
+			
+			// # Set the Mod's properties from the PlatformMod object.
+			MOD_ID = MOD.getModId();
+			LOGGER = MOD.getLogger();
+			CONFIG = MOD.getConfig();
+			
+			// # Initialize Mod
+			init();
+		}
+		
+		private static void init() {
+			Platform.init_mod( MOD );
+			
+			// # Activate Features
+			featureManager.addFeature( "uniqueIdea", uniqueIdeaFeature::execute );
+		}
 	}
-	
-	private static void init() {
-		Platform.init_mod( MOD );
-		
-		// # Activate Features
-		featureManager.addFeature( "uniqueIdea", uniqueIdeaFeature::execute );
-	}
-}`
+
+`
 
 # 2. Config
 
 Setup your Config as you normally would. The name will require the platform prefix.
 
-`@Config(name = "villagerunknown-uniquemodname")
-public class UniquemodnameConfigData implements me.shedaniel.autoconfig.ConfigData {
-	
-	/**
-	 * General
-	 */
-	
-	@ConfigEntry.Category("General")
-	public int uniqueConfigItem = 0;
-	
-}`
+`
+
+	@Config(name = "authorname-uniquemodname")
+	public class UniquemodnameConfigData implements me.shedaniel.autoconfig.ConfigData {
+		
+		/**
+		 * General
+		 */
+		
+		@ConfigEntry.Category("General")
+		public int uniqueConfigItem = 0;
+		
+	}
+
+`
 
 # 3. Mod Menu Client Integration
 
 Setup your Mod Menu Client Integration as you normally would.
 
-`public class ModMenuIntegration implements ModMenuApi {
-	
-	@Override
-	public ConfigScreenFactory<?> getModConfigScreenFactory() {
-		return parent -> AutoConfig.getConfigScreen(UniquemodnameConfigData.class, parent).get();
+`
+
+	public class ModMenuIntegration implements ModMenuApi {
+		
+		@Override
+		public ConfigScreenFactory<?> getModConfigScreenFactory() {
+			return parent -> AutoConfig.getConfigScreen(UniquemodnameConfigData.class, parent).get();
+		}
+		
 	}
-	
-}`
+
+`
 
 # 4. Feature
 
 Now you're ready to add features. Every feature starts like this:
 
-`public class uniqueIdeaFeature {
-	
-	public static void execute() {
-		// # Your feature initializes here.
+`
+
+	public class uniqueIdeaFeature {
+		
+		public static void execute() {
+			// # Your feature initializes here.
+		}
+
 	}
 
-}`
+`
